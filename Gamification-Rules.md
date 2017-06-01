@@ -23,7 +23,8 @@ Checklist des exigences à remplir, à faire, à accepter, bref, tout ce qu'il f
  :sparkles: passeport maker :sparkles:  
  :sparkles: badge Github noobs  :octocat: :sparkles:  
  :sparkles: 50 CRRR :sparkles:  
- :game_die: Access to gamification  :game_die:
+ :game_die: Access to gamification  :game_die:  
+And listed on the **SuperUser member list** (WIKI on the left) with level "write access" on community repository
 
 ### MetaUser
 - [ ] :mushroom: :mushroom: :mushroom:
