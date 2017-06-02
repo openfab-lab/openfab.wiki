@@ -13,9 +13,9 @@ Checklist des exigences à remplir, à faire, à accepter, bref, tout ce qu'il f
 
 ### SuperUser
 - [ ] inscription à github
-- [ ] Ordre permanent bancaire 34€/mois
 - [ ] création d'un repository perso
 - [ ] création d'un premier document markdown (readme.md de présentation)  
+- [ ] Ordre permanent bancaire 34€/mois  
 - [ ] Réalisation de son passeport maker et documentation sur son compte github
 - [ ] Allez sur le github Openfab-lab/openfab et créer une nouvelle Issues pour se présenter à la communauté. 
 
