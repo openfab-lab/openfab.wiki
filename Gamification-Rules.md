@@ -12,8 +12,8 @@ Checklist des exigences à remplir, à faire, à accepter, bref, tout ce qu'il f
  :sparkles: 20 CRRR :sparkles:
 
 ### SuperUser
-- [ ] Ordre permanent bancaire 34€/mois
 - [ ] inscription à github
+- [ ] Ordre permanent bancaire 34€/mois
 - [ ] création d'un repository perso
 - [ ] création d'un premier document markdown (readme.md de présentation)  
 - [ ] Réalisation de son passeport maker et documentation sur son compte github
