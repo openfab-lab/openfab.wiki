@@ -8,12 +8,13 @@ héhé oui ill faud des documentations à propos de l'organisation interne. (je 
 Les premières pages n'ont pas encore de logique ni de table des matières.   
 Il y a aujourd'hui une ébauche sur les étapes d'introduction à la gamification Openfab.
 - https://github.com/openfab-lab/openfab/wiki/Gamification-Rules  
+
 et sur les procédures.   
 - https://github.com/openfab-lab/openfab/wiki/Procedures
 
 L'objectif est de réunir et décrire, ici sous la forme du wiki, les documents et processus testé et validés par la communauté. Ce processus restera itératif, une solution restera valide jusqu'à ce qu'elles ne le soit plus et donc remplacée par quelque chose de mieux.
 
-## règles d'or
+## :scroll: * Règles d'or * :scroll:
 1. :scroll:  Toutes remarques est à signaler au travers des issues.  
 >   - [About issues](https://help.github.com/articles/about-issues/)
 >   - [Mastering issues](https://guides.github.com/features/issues/)
@@ -21,7 +22,7 @@ L'objectif est de réunir et décrire, ici sous la forme du wiki, les documents 
 2. :scroll:  Tout problème signalé s'accompagne d'un titre clair, d'un contenu descriptif et d'une proposition de solution. 
 >   - Un problème ou tension (comme en Holacratie) n'est pas que négatif, ça peut être un nouveau projet, une idée, un nouveau client ou une opportunité potentielle à proposer. 
 
-:sparkles: REWARDS :sparkles:
+### :sparkles: REWARDS :sparkles:
   - 10 commits = :sparkles:1crrr:sparkles:
   - 1 issues/question = :sparkles:1crr:sparkles:
   - 1 issues/solution = :sparkles:5crr:sparkles:
