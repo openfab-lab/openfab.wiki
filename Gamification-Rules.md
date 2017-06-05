@@ -12,12 +12,15 @@ Checklist des exigences à remplir, à faire, à accepter, bref, tout ce qu'il f
  :sparkles: 20 CRRR :sparkles:
 
 ### SuperUser
-- [ ] inscription à github
-- [ ] création d'un repository perso
-- [ ] création d'un premier document markdown (readme.md de présentation)  
-- [ ] Ordre permanent bancaire 34€/mois  
-- [ ] Réalisation de son passeport maker et documentation sur son compte github
-- [ ] Allez sur le github Openfab-lab/openfab et créer une nouvelle Issues pour se présenter à la communauté. 
+:mushroom: LevelUP :mushroom:  avec présentation du niveau SuperUser et les "bonus" débloqués 
+soit par le tutoriel suivant:  
+
+- [ ] inscription à github et [description de son profil](https://help.github.com/articles/adding-a-bio-to-your-profile/)
+- [ ] création d'un [repository perso](https://help.github.com/articles/creating-a-new-repository/)
+- [ ] création d'un [premier document markdown](https://help.github.com/articles/editing-files-in-your-repository/) (par exemple: readme.md de présentation)  
+- [ ] Ordre permanent bancaire 34€/mois + documentation sur son repository  [via ajout d'image](http://solutionoptimist.com/2013/12/28/awesome-github-tricks/)
+- [ ] Réalisation de son passeport maker et documentation sur son compte github [voir tuto passport maker](https://github.com/openfab-lab/passeportMaker)
+- [ ] Allez sur le [repository Openfab-lab/openfab](https://github.com/openfab-lab/openfab) et créer une nouvelle Issues pour se présenter à la communauté. 
 
 **Reward:**  
  :sparkles: passeport maker :sparkles:  
@@ -25,6 +28,13 @@ Checklist des exigences à remplir, à faire, à accepter, bref, tout ce qu'il f
  :sparkles: 50 CRRR :sparkles:  
  :game_die: Access to gamification  :game_die:  
 And listed on the **SuperUser member list** (WIKI on the left) with level "write access" on community repository
+
+**next step :**   
+- petite explication de ce qui a été appris et à quoi ça va servir. 
+- comment obtenir des crédits supplémentaires? 
+  - achat 
+  - tâches.
+
 
 ### MetaUser
 - [ ] :mushroom: :mushroom: :mushroom:
