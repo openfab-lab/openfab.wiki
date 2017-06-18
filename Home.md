@@ -1,5 +1,3 @@
-# Welcome to the OpenFab wiki!
-
 ![OpenFab](http://openfab.be/wp-content/uploads/2013/11/openfab_logo.png)
 
 Here you will find the documentation about our internal organization. 
@@ -7,17 +5,20 @@ héhé oui ill faud des documentations à propos de l'organisation interne. (je 
 
 Les premières pages n'ont pas encore de logique ni de table des matières.   
 Il y a aujourd'hui : 
-# Welcome
-## Inscription
+# Welcome to the OpenFab wiki!
+## [[Inscription]]
 une ébauche sur les étapes d'introduction à la gamification Openfab.
 - https://github.com/openfab-lab/openfab/wiki/Gamification-Rules  
-### User level
-## Gamification
-### how to level UP
-### Missions
+### [[User level]]
+### [[Tarifs]]
+## [[Gamification]]
+### [[how to level UP]]
+### [[SuperUser level]]
+### [[Missions]]
+### [[Currensee]]
 
-et sur les procédures.   
-- https://github.com/openfab-lab/openfab/wiki/Procedures
+~~et sur les procédures.~~   
+- ~~https://github.com/openfab-lab/openfab/wiki/Procedures~~
 
 L'objectif est de réunir et décrire, ici sous la forme du wiki, les documents et processus testé et validés par la communauté. Ce processus restera itératif, une solution restera valide jusqu'à ce qu'elles ne le soit plus et donc remplacée par quelque chose de mieux.
 
