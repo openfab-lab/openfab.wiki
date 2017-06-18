@@ -6,8 +6,15 @@ Here you will find the documentation about our internal organization.
 héhé oui ill faud des documentations à propos de l'organisation interne. (je paye une bière à le premier qui corrige les fautes ici même)
 
 Les premières pages n'ont pas encore de logique ni de table des matières.   
-Il y a aujourd'hui une ébauche sur les étapes d'introduction à la gamification Openfab.
+Il y a aujourd'hui : 
+# Welcome
+## Inscription
+une ébauche sur les étapes d'introduction à la gamification Openfab.
 - https://github.com/openfab-lab/openfab/wiki/Gamification-Rules  
+### User level
+## Gamification
+### how to level UP
+### Missions
 
 et sur les procédures.   
 - https://github.com/openfab-lab/openfab/wiki/Procedures
