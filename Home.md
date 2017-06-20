@@ -11,6 +11,8 @@ une ébauche sur les étapes d'introduction à la gamification Openfab.
 - https://github.com/openfab-lab/openfab/wiki/Gamification-Rules  
 ### [[User level]]
 ### [[Tarifs]]
+## [[How to make almost everything?]]
+## [[FAQ]]
 ## [[Gamification]]
 ### [[how to level UP]]
 ### [[SuperUser level]]
