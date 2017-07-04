@@ -14,4 +14,4 @@ As said Reid Hoffman, the founder of LinkedIn : "If you're not embarrassed by th
 - Empowerment.  
 OpenFab is a tool for the community that empowers its members: production means, trainings, learning from peers, ... It's a virtuous spiral, the community makes members greater which in return makes the community better and so forth.  
 
-With those 3 pillars, we are aiming to build a resilient tool to try and try again, develop us all and find our place in this complex world.
+With those 3 pillars, we are aiming to build a resilient tool to try and try again, our own methodology. This way we can develop us all and find our place in this complex world.
