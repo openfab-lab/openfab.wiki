@@ -24,7 +24,7 @@ Biomimicry Institute : "Biomimicry is an approach to innovation that seeks susta
 
 
 ## A changing world
-We are facing 3 disruptions at the macro level, global, Nous sommes face à 3 ruptures au niveau macro, global, qui touchent l’humanité dans son entièreté :
+We are facing 3 disruptions at the macro level, global:  
 __Ecological disruption.__ We are facing a scarcity of natural resources. As most of us knows it, our stocks are limited and we have to deal with it.
 
 __Economical disruption.__ Thomas Piketty, French economist, demonstrated it in "_Capital in the Twenty-First Century_", rate of return on capital is greater than the rate of economic growth over the long term, the result is concentration of wealth, this digs inequalities. Our economy is like an elastic, we are stretching it but its elasticity isn't infinite, it's going to break.
