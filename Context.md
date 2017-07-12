@@ -3,16 +3,16 @@
 Before being a FabLab, OpenFab is a community based on mutual interests:
 
 Mutual interests:
-- **Maker movement. ** 
+- **Maker movement. **  
 [The MakerHood explains](https://blog.fab.city/towards-socially-inclusive-and-sustainable-neighbourhoods-in-european-cities-f0f5450c70a0): Though this maker movement is about more than just making. It is about the voluntary association, cooperation, and shared purpose that cultivates Maker Culture.
 
 - **Open Source.**  
 As the OpenSource Everything Manifesto says: I will say that again in a different way: the persistent unethical and ignorant emphasis on secrecy and on making decisions for partisan advantage or to pay off campaign contributors and select insiders is not sustainable. We the People have an opportunity to embrace this manifesto of Open-Source Everything and bury 'rule of secrecy.' This is why I am optimistic about the future.
 
-- **Permaculture.  **
+- **Permaculture.  **  
 Bill Mollison, referred to as the "father of permaculture" : "Permaculture is a philosophy of working with, rather than against nature; of protracted & thoughtful observation rather than protracted & thoughtless labour; of looking at plants & animals in all their functions, rather than treating any area as a single-product system."
 
-- **Biomimicry.  **
+- **Biomimicry.  **  
 Biomimicry Institute : "Biomimicry is an approach to innovation that seeks sustainable solutions to human challenges by emulating nature’s time-tested patterns and strategies."
 
 ## A (rapidly) changing world
