@@ -6,6 +6,9 @@ héhé oui il faut des documentations à propos de l'organisation interne.
 Les premières pages n'ont pas encore de logique ni de table des matières.   
 Il y a aujourd'hui : 
 # Welcome to the OpenFab wiki!
+## [[Intro]]  
+### [[Context]] 
+### [[Objective]]
 ## [[Inscription]]
 une ébauche sur les étapes d'introduction à la gamification Openfab.
 - https://github.com/openfab-lab/openfab/wiki/Gamification-Rules  
