@@ -33,7 +33,8 @@ And listed on the **SuperUser member list** (WIKI on the left) with level "write
 - petite explication de ce qui a été appris et à quoi ça va servir. 
 - comment obtenir des crédits supplémentaires? 
   - achat 
-  - tâches.
+  - Missions
+  - Quêtes
 
 
 ### MetaUser
@@ -44,5 +45,4 @@ And listed on the **SuperUser member list** (WIKI on the left) with level "write
 **Reward:**   
  :sparkles: :princess: :sparkles:
 
-## 2. Tarifs
-https://github.com/openfab-lab/openfab/blob/master/priceListFR.md
+## 2. [Tarifs](https://github.com/openfab-lab/openfab/wiki/Tarifs)
