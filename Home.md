@@ -1,7 +1,7 @@
 ![OpenFab](http://openfab.be/wp-content/uploads/2013/11/openfab_logo.png)
 
 Here you will find the documentation about our internal organization. 
-héhé oui ill faud des documentations à propos de l'organisation interne. (je paye une bière à le premier qui corrige les fautes ici même)
+héhé oui il faut des documentations à propos de l'organisation interne. 
 
 Les premières pages n'ont pas encore de logique ni de table des matières.   
 Il y a aujourd'hui : 
