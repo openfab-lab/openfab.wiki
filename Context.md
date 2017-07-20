@@ -11,6 +11,7 @@ As the OpenSource Everything Manifesto says: I will say that again in a differen
 
 - **Permaculture.**  
 Bill Mollison, referred to as the "father of permaculture" : "Permaculture is a philosophy of working with, rather than against nature; of protracted & thoughtful observation rather than protracted & thoughtless labour; of looking at plants & animals in all their functions, rather than treating any area as a single-product system."
+OBREDIM for Observation, Boundarie, Resource, Evaluation, Design, Implementation and Maintenance.
 
 - **Biomimicry.**  
 Biomimicry Institute : "Biomimicry is an approach to innovation that seeks sustainable solutions to human challenges by emulating nature’s time-tested patterns and strategies."
