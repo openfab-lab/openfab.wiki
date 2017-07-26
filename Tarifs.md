@@ -13,7 +13,6 @@ Pour le particulier, hors projet commercial.
 Description  | prix | unité
 ------|:------:|---
 Accès atelier | 10€  | la journée
-Formation|10€|l'heure
 Découpe laseraur  | 10€  | l'heure
 CNC|10€|l'heure
 3d Printer|0.1€|le gramme PLA
