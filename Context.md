@@ -1,4 +1,3 @@
-# Context: 
 ## Shared values, mutual interests
 Before being a FabLab, OpenFab is a community based on mutual interests:
 
