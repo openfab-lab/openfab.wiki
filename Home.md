@@ -1,10 +1,10 @@
 ![OpenFab](http://openfab.be/wp-content/uploads/2013/11/openfab_logo.png)
 
-Here you will find the documentation about our internal organization. 
-héhé oui il faut des documentations à propos de l'organisation interne. 
+Here you will find the documentation about our internal organization.   
+*héhé oui il faut des documentations à propos de l'organisation interne.* 
 
-Les premières pages n'ont pas encore de logique ni de table des matières.   
-Il y a aujourd'hui : 
+![rug-funny-doormats](https://user-images.githubusercontent.com/12049360/28679170-a1a2e276-72f2-11e7-8e62-30f7a687909c.jpg)
+   
 # Welcome to the OpenFab wiki!
 ## [[Intro]]  
 ### [[Context]] 
@@ -13,7 +13,7 @@ Il y a aujourd'hui :
 une ébauche sur les étapes d'introduction à la gamification Openfab.
 - https://github.com/openfab-lab/openfab/wiki/Gamification-Rules  
 ### [[User level]]
-### [[Tarifs]]
+### [Tarifs](https://github.com/openfab-lab/openfab/wiki/Tarifs-USER)
 ## [[How to make almost everything?]]
 ## [[FAQ]]
 ## [[Gamification]]
@@ -35,8 +35,9 @@ L'objectif est de réunir et décrire, ici sous la forme du wiki, les documents 
 2. :scroll:  Tout problème signalé s'accompagne d'un titre clair, d'un contenu descriptif et d'une proposition de solution. 
 >   - Un problème ou tension (comme en Holacratie) n'est pas que négatif, ça peut être un nouveau projet, une idée, un nouveau client ou une opportunité potentielle à proposer. 
 
-### :sparkles: REWARDS :sparkles:
-  - 10 commits = :sparkles:1crrr:sparkles:
+### :sparkles: REWARDS* :sparkles:
   - 1 issues/question = :sparkles:1crr:sparkles:
   - 1 issues/solution = :sparkles:5crr:sparkles:
   - 1 documentation = :sparkles::game_die::game_die::game_die::sparkles: 
+
+*via passport maker
