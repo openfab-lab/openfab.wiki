@@ -17,30 +17,32 @@ Le présent règlement intérieur s’applique à toutes les [activités](#2.4) 
 + Donner une charte d'utilisation et de sécurité pour toute personne de passage dans les locaux de l'association.
 
 ## Table des matières
-- 1 [**Usagers et fonctions**](#1)   
+- 1.0 [**Usagers et fonctions**](#1)   
   - 1.1 [membres adhérents](#1.1)     
-    - 1.1.1 [User ['juzər] :seedling:](#1.1)       
+    - 1.1.1 [User ['juzər] :seedling:](#1.1.1)       
     - 1.1.2 [superUser ['supər 'juzər] :herb:](#1.1.2)     
   - 1.2 [membres effectifs](#1.2)     
     - 1.2.1 [metaUser ['mɛtə 'juzər] :sunflower:](#1.2.1)        
     - 1.2.2 [Pro [proʊ] :deciduous_tree:](#1.2.2)      
     - 1.2.3 [Explorer [ɪk'splɔrər] :octocat:](#1.2.3)      
   - 1.3 [Guest [gɛst] :wave:](#1.3)   
-- 2 [**Règles de fonctionnement**](#2)   
-  - 2.1 Accès à l'atelier
-  - 2.2 Accès aux machines
-  - 2.3 Habilitation
-  - 2.4 [**Activités**](#2.4)
-    - FabLab
-    - Evénements
-    - Workshops
-    - Services clients
-- 3 [**Responsabilités**](#3)
-  - Fabmanager
-  - Membres
-  - Dispositions relatives à l’accueil des mineurs
-  - Documentation
-  - Comportement
+- 2.0 [**Règles de fonctionnement** :scroll:](#2)   
+  - 2.1 [**Accès à l'atelier** :old_key:](#2.1)
+  - 2.2 [**Accès aux machines** :wrench::wrench:](#2.2)
+  - 2.3 [**Habilitation** :star:](#2.3)
+  - 2.4 [**Activités** :beers:](#2.4)
+    - 2.4.1 FabLab
+    - 2.4.2 Evénements
+    - 2.4.3 Workshops
+    - 2.4.4 Services clients
+- 3.0 [**Responsabilités**](#3)
+  - 3.1 Fabmanager
+  - 3.2 Membres
+  - 3.3 Dispositions relatives à l’accueil des mineurs
+  - 3.4 Documentation
+  - 3.5 Comportement
+- 4.0 Monnaie locale
+- 5.0 Teams
 
 
 <a name="1"/>
@@ -89,6 +91,8 @@ C'est la première étape pour tous, devenir membre de l'asbl c'est le niveau 1.
 
 **Les 5 conditions suivantes sont à remplir:**
 
+[pdf de la checklist A4](https://github.com/openfab-lab/openfab/blob/ASBL/_space/asbl/checklist.pdf)
+
 - [ ] L'inscription se fera en ligne via le formulaire présent sur [le site Openfab](http://openfab.be/adhesion)  
 - [ ] Les mineurs adhérents à l’association devront fournir une Fiche d’autorisation parentale ou tutélaire.  
 `link?.... à compléter....`  
@@ -116,14 +120,52 @@ L'adhésion ne donne pas les droits suivants :
 
 #### 1.1.2 Niveau 2, "superUser"
 
+L’adhérent de niveau 2 a obtenu un premier badge pour la validation d'une compétence. [voir "Habilitation"](#2.3)  
+L’adhérent sera porteur d'un maximum de 3 badges.  
 
 <a name="1.2"/>
 
 ### 1.2 Les membres effectifs
 
-#### 1.2.1 Niveau 3, "metaUser"
+Les membres effectifs sont, par définition :
+- Les membres fondateurs :
+ceux qui sont présents à la création de l'association.
+- Les membres associés : qui rentrent dans l'association après la constitution de l'association. Ils s'associent au projet en cours de route.
 
-   
+Les membres fondateurs et les membres associés forment un seul groupe indissociable : les membres effectifs;
+
+Les membres effectifs bénéficient :
+- du droit de vote à l'assemblée générale
+- du droit de postuler pour un rôle dans le Conseil d'administration
+- d'un accès à l'atelier inclus dans leur formule d'abonnement
+- du passport Maker
+- d'une capacité illimitée en badges
+- du droit de participer à une "team" (voir [team](#))
+
+Les conditions pour monter en niveau s'échelonnent selon:
+
+<a name="1.2.1"/>
+
+#### 1.2.1 Niveau 3: "metaUser"
+
+- Le membre metaUser paye un abonnement au mois de 34€ et s'engage au minimum sur une durée d'un an.  
+- Le membre peut annuler cette abonnement auprès de son établisement bancaire quand il le veut après cette période de 12 mois. Merci d'en faire part officiellement par e-mail à contact@openfab.be  
+- Le membre continue de payer le supplément matériaux et/ou utilisation machines.
+-
+
+
+<a name="1.2.2"/>
+
+#### 1.2.2 Niveau 4: "Pro"
+
+<a name="1.2.3"/>
+
+#### 1.2.3 Niveau 5: "Explorer"
+
+
+<a name="1.3"/>
+
+#### 1.3 Niveau rien: "Guest"
 
 - Abonnement et récurrence.   
 34€/mois, domiciliation, crédits gratuit *`____ à compléter.... `*  
@@ -137,6 +179,24 @@ Validité, usage, achat, troc, level UP, tâches, ...  *`____ à compléter.... 
 
 <a name="2"/>
 
-## Règlement de l'atelier « OpenFab »
+## 2. Règles de fonctionnement
 
-### 2. Les activités
+<a name="2.1"/>
+
+### 2.1 L'accès à l'atelier
+
+<a name="2.2"/>
+
+### 2.2 L'accès aux machines
+
+<a name="2.3"/>
+
+### 2.3 Habilitation, certification des compétences
+
+<a name="2.4"/>
+
+### 2.4 Les activités
+Horaires:  
+Du lundi au vendredi de 9 h à 18 h.  
+> Ce n'est pas une permanence, annoncez vous par mail ou tel pour vérifier qu'il y a quelqu'un, ou réserver à l'avance.
+*`s'occuper d'une permanence est une manière de gagner des crédits (! > LEVEL 1.0)____ à compléter.... `*
