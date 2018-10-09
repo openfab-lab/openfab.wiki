@@ -1,3 +1,3 @@
 # TeamBoss
-**OpenCall:** Dewi
-**Workshop:** Louis
+**OpenCall:** @DewiBrunet  
+**Workshop:** @satblip
