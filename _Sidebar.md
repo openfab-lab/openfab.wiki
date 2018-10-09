@@ -1,3 +1,3 @@
 # TeamBoss
-**OpenCall:** @DewiBrunet  
-**Workshop:** @satblip
+**OpenCall:** [Dewi](@DewiBrunet)  
+**Workshop:** [Louis](@satblip)
