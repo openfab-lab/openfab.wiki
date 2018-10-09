@@ -5,7 +5,8 @@ Here you will find the documentation about our internal organization.
 
 ![rug-funny-doormats](https://user-images.githubusercontent.com/12049360/28679170-a1a2e276-72f2-11e7-8e62-30f7a687909c.jpg)
 
-## Process
+## Architecture 
+
 ~~et sur les procédures.~~   
 - ~~https://github.com/openfab-lab/openfab/wiki/Procedures~~
 
@@ -13,6 +14,14 @@ If you asked yourself "Where could be **documented** this?" then it should be do
 
 L'objectif est de réunir et décrire les documents et processus testé et validés par la communauté.  
 Ces processus resterons en developpement itératif et une solution restera valide jusqu'à ce qu'elle ne le soit plus.  A vous de proposer une amelioration via le systeme d'issue et remplacer ce qui ne fonctionne pas bien par quelque chose qui fonctionne mieux.
+
+from macro to micro  
+- Facebook, page and group as a showcase (vitrine) and global communication.  
+Easy to share news, events and shit.  
+  - Used in relation with Instagram, again, to showcase our stuff. 
+It's proposed to have a 
+
+--- 
 
 ## :scroll: * Règles d'or * :scroll:
 1. :scroll:  Toutes remarques est à signaler au travers des issues.  
