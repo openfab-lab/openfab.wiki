@@ -21,6 +21,13 @@ Easy to share news, events and shit.
   - Used in relation with Instagram, again, to showcase our stuff. 
 It's proposed to have a 
 
+
+## At level 3, you can join a team
+### Team-Job
+- How to join the team? Requirements, rewards and conditions?   
+- How to propose and or Do a job? [This is da Workflow to follow](https://github.com/openfab-lab/devis-et-facturation/wiki/Workflow).
+- And, of course, this is most important, you'll need a
+
 --- 
 
 ## :scroll: * Règles d'or * :scroll:
