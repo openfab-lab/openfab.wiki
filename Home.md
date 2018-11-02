@@ -24,7 +24,7 @@ It's proposed to have a
 
 ## At level 3, you can join a team
 ### Team-Job
-- How to join the team? Requirements, rewards and conditions?   
+- How to join the team? Requirements, rewards and conditions? Create a new issue and ask to the teamBoss.    
 - How to propose and or Do a job? [This is da Workflow to follow](https://github.com/openfab-lab/devis-et-facturation/wiki/Workflow).
 - And, of course, this is most important, you'll need a
 
